@@ -1,0 +1,14 @@
+plugins {
+    id 'com.android.application' version '8.5.0'
+}
+android {
+    namespace 'com.poolaim'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.poolaim'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
